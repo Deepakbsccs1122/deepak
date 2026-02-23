@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FIT College</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        marquee {
+            background: #ffcc00;
+            color: #002244;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        header {
+            background: #002244;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: #004080;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background: orange;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .courses {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+
+        form {
+            max-width: 400px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        input, textarea {
+            margin: 10px 0;
+            padding: 10px;
+        }
+
+        button {
+            padding: 10px;
+            background: #002244;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #002244;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+
+<marquee behavior="alternate" direction="left">
+    Welcome to FIT College - DEEPAK
+</marquee>
+
+<header>
+    <h1>FIT College</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Welcome to FIT College</h2>
+    <p>Empowering students for a brighter future</p>
+    <button onclick="applyNow()">Apply Now</button>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>FIT College provides quality education and skill development programs.</p>
+</section>
+
+<section id="courses">
+    <h2>Our Courses</h2>
+    <div class="courses">
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Programming, AI, Data Science</p>
+        </div>
+        <div class="card">
+            <h3>Business Management</h3>
+            <p>Leadership and Entrepreneurship</p>
+        </div>
+        <div class="card">
+            <h3>Engineering</h3>
+            <p>Technical and Practical Learning</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 FIT College. All Rights Reserved.</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+    function applyNow() {
+        alert("Admissions are now open! Apply soon.");
+    }
+
+    function validateForm() {
+        var name = document.getElementById("name").value;
+        var email = document.getElementById("email").value;
+        var message = document.getElementById("message").value;
+
+        if (name == "" || email == "" || message == "") {
+            alert("Please fill all fields.");
+            return false;
+        }
+
+        alert("Message sent successfully!");
+        return true;
+    }
+</script>
+
+</body>
+</html>
